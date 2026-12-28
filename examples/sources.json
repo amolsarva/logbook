@@ -1,0 +1,5 @@
+[
+  { "app": "notes", "event": "saved", "kind": "jsonl", "path": "~/Library/Application Support/Notes/log.jsonl", "by": "verb", "values": ["add", "edit"], "optional": true },
+  { "app": "backup", "event": "status", "kind": "json", "path": "~/Backups/status.json", "fields": { "files": "totals.files", "finished": "finished" }, "optional": true },
+  { "app": "tasks", "event": "totals", "kind": "folder", "path": "~/Library/Application Support/Tasks/lists", "list": "items", "by": "status", "values": ["open", "done"], "where": { "draft": false }, "optional": true }
+]

@@ -1,0 +1,8 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><meta name="robots" content="noindex">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src https://api.github.com https://raw.githubusercontent.com; base-uri 'none'; form-action 'none'">
+<title>Logbook</title><link rel="stylesheet" href="viewer.css"></head><body data-repo="amolsarva/logbook"><main>
+<header><h1>Logbook</h1><button id="refresh">Refresh</button><button id="forget" hidden>Lock</button></header>
+<p id="status" role="status">Loading…</p>
+<form id="unlock" hidden><label for="key">Read key</label><input id="key" type="password" autocomplete="off" spellcheck="false"><button>Unlock on this device</button></form>
+<section id="devices" aria-label="Computers"></section><section id="days" aria-label="Activity"></section><button id="older" hidden>Show older</button>
+</main><script type="module" src="viewer.js"></script></body></html>
